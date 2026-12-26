@@ -1,0 +1,23 @@
+{
+  "name": ["Robin", "Example"],
+  "intro": ["I build mobile apps.", "Here is what's inside."],
+  "apps": [
+    {"name": "Tidepool", "lines": ["A pocket guide to the", "creatures on your beach."], "url": "https://example.com/tidepool", "button": "App Store", "screen": "chat"},
+    {"name": "Slow Mail", "lines": ["Letters that take as long", "as real ones."], "url": "https://example.com/slow-mail", "button": "Website", "screen": "code"},
+    {"name": "Kilo", "lines": ["A lifting log without", "the noise."], "url": "https://example.com/kilo", "button": "Google Play", "screen": "ring"}
+  ],
+  "stack": [
+    {"name": "Mobile", "items": "Flutter, Swift, Kotlin"},
+    {"name": "Backend", "items": "Go, PostgreSQL"},
+    {"name": "Release", "items": "GitHub Actions, Fastlane"}
+  ],
+  "parts": [
+    {"name": "tiny-router", "note": "Routing in 200 lines", "url": "https://example.com/tiny-router", "shape": "chip"},
+    {"name": "snapdiff", "note": "Compare screenshots", "url": "https://example.com/snapdiff", "shape": "camera"}
+  ],
+  "links": [
+    {"name": "Website", "url": "https://example.com"},
+    {"name": "Mastodon", "url": "https://example.com/mastodon"},
+    {"name": "Email", "url": "mailto:robin@example.com"}
+  ]
+}
